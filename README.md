@@ -38,7 +38,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\SystemMonitor.ps1
 ## Watt (POWER) সম্পর্কে সত্যি কথা
 
 - **ব্যাটারিতে চালালে** Windows আসল `DischargeRate` দেয় — তাই সত্যিকারের watt দেখাবে, যেমন `9.8 W · 87%`।
-- **চার্জারে থাকলে** এই ল্যাপটপে (Walton Passion BX / i5-1235U) কোনো wall-power sensor নেই — `Power Meter` counter সব সময় `0` দেয়। তাই CPU লোড আর TDP থেকে হিসাব করা **আনুমানিক** watt দেখানো হয়: `AC · ≈11.4 W`। `≈` চিহ্ন মানে এটা অনুমান, মাপা মান নয়।
+- **চার্জারে থাকলে** এই ল্যাপটপে  i5-1235U) কোনো wall-power sensor নেই — `Power Meter` counter সব সময় `0` দেয়। তাই CPU লোড আর TDP থেকে হিসাব করা **আনুমানিক** watt দেখানো হয়: `AC · ≈11.4 W`। `≈` চিহ্ন মানে এটা অনুমান, মাপা মান নয়।
 - 100% নির্ভুল মাপ চাইলে দেয়ালে একটা plug power meter লাগাতে হবে, অথবা চার্জার খুলে ব্যাটারিতে চালালে আসল watt দেখবেন।
 
 ## অটোস্টার্ট (এখনই সেট করা আছে)
